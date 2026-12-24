@@ -81,31 +81,3 @@ Assignment-04-Freelancing-Profiles/
 │
 ├── Send_Log.md
 └── README.md
-Folder & File Descriptions
-permission/: Client permission email screenshot (client_permission.jpeg).
-
-screenshots/: Evidence of freelancing profiles and portfolio uploads.
-
-screenshots/proposals/: Screenshots of submitted freelance proposals (#1–#15).
-
-Send_Log.md: Detailed record of submitted proposals, platforms, and dates.
-
----
-
-## 🎯 Learning Outcomes
-Through this assignment, I gained practical experience in:
-1. Creating and optimizing professional freelancing profiles across multiple platforms.
-2. Presenting technical skills and development experience professionally.
-3. Showcasing real development work as a portfolio project.
-4. Searching for and evaluating suitable freelance opportunities.
-5. Writing and submitting tailored freelance proposals.
-6. Understanding bidding systems and platform restrictions.
-7. Maintaining structured records and screenshot evidence using Git & GitHub.
-
----
-
-## 🏁 Conclusion
-This assignment provided valuable hands-on exposure to the freelancing ecosystem and helped me build a professional presence across four major platforms. All profile evidence, client permission documentation, and submitted proposal logs are maintained in this repository.
-
----
-
